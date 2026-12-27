@@ -1,0 +1,1620 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Principal" />
+    <link rel="icon" type="image/png" href="data:image/png;base64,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QAAAADAc2ZWAe6sWAQQAAADDEyLgMqUrAZdUJQIIAAAAhqvzmoBKRAABAADA8FVuJYAAAABgNCoVAQQAAACjk42Ae8uMAAIAAIDRChHwGpUYAQQAAACj1xkBl446AggAAADKUepKAAEAAEB5QgT8pKSPjHIlgAAAAKBc2Qi41zn3faOIAAIAAIDydUbA0FcCCAAAAKohRMBPKB0HDHUlgAAAAKA6shEw1HEAAQAAQLWMJAIIAAAAqmfo4wACAACAagoR8ONKI+AVg4wAAgAAgOrKRsBAxwEEAAAA1TaUlQACAACA6utcCeg7AggAAADqYaArAQQAAAD1ESLg1Uoj4JU7jQACAACAeslGwL2ZCCh0TicAAACon24rAUmRCCAAAACopxABPyZ/TYAkOecsz28mAAAAqK9JSW2lEfAjZpYo57mdAAAAoN4akhKlqwGFfhMAAKi3hqRcS//Z3wAAACJDAAAAECECAACACBEAAABEiAAAACBCBAAAABEiAAAAiBABAABAhAgAAAAiRAAAABAhAgAAgAgRAAAARIgAAAAgQgQAAAARIgAAAIgQAQAAQIQIAAAAIkQAAAAQIQIAAIAIEQAAAESIAAAAIEIEAAAAESIAAACIEAEAAECECAAAACJEAAAAECECAACACBEAAABEiAAAACBCBAAAABEiAAAAiBABAABAhAgAAAAiRAAAABAhAgAAgAgRAAAARIgAAAAgQgQAAAARIgAAAIgQAQAAQIQIAAAAIkQAAAAQIQIAAIAIEQAAAESIAAAAIEIEAAAAESIAAACIEAEAAECECAAAACJEAAAAECECAACACBEAAABEiAAAACBCBAAAABEiAAAAiBABAABAhAgAAAAiRAAAABAhAgAAgAgRAAAARIgAAAAgQgQAAAARIgAAAIgQAQAAQIQIAAAAIkQAAAAQIQIAAIAIEQAAAESIAAAAIEIEAAAAESIAAACIEAEAAECECAAAACJEAAAAECECAACACBEAAABEiAAAACBCBAAAABEiAAAAiBABAABAhAgAAAAiRAAAABAhAgAAgAgRAAAARIgAAAAgQgQAAAARIgAAAIgQAQAAQIQIAAAAIkQAAAAQIQIAAIAIEQAAAESIAAAAIEIEAAAAESIAAACIEAEAAECECAAAACJEAAAAECECAACACBEAAABEqEgAuKE9CgAAMFJFAmBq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" />
+    <link rel="apple-touch-icon" href="data:image/png;base64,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QAAAADAc2ZWAe6sWAQQAAADDEyLgMqUrAZdUJQIIAAAAhqvzmoBKRAABAADA8FVuJYAAAABgNCoVAQQAAACjk42Ae8uMAAIAAIDRChHwGpUYAQQAAACj1xkBl446AggAAADKUepKAAEAAEB5QgT8pKSPjHIlgAAAAKBc2Qi41zn3faOIAAIAAIDydUbA0FcCCAAAAKohRMBPKB0HDHUlgAAAAKA6shEw1HEAAQAAQLWMJAIIAAAAqmfo4wACAACAagoR8ONKI+AVg4wAAgAAgOrKRsBAxwEEAAAA1TaUlQACAACA6utcCeg7AggAAADqYaArAQQAAAD1ESLg1Uoj4JU7jQACAACAeslGwL2ZCCh0TicAAACon24rAUmRCCAAAACopxABPyZ/TYAkOecsz28mAAAAqK9JSW2lEfAjZpYo57mdAAAAoN4akhKlqwGFfhMAAKi3hqRcS//Z3wAAACJDAAAAECECAACACBEAAABEiAAAACBCBAAAABEiAAAAiBABAABAhAgAAAAiRAAAABAhAgAAgAgRAAAARIgAAAAgQgQAAAARIgAAAIgQAQAAQIQIAAAAIkQAAAAQIQIAAIAIEQAAAESIAAAAIEIEAAAAESIAAACIEAEAAECECAAAACJEAAAAECECAACACBEAAABEiAAAACBCBAAAABEiAAAAiBABAABAhAgAAAAiRAAAABAhAgAAgAgRAAAARIgAAAAgQgQAAAARIgAAAIgQAQAAQIQIAAAAIkQAAAAQIQIAAIAIEQAAAESIAAAAIEIEAAAAESIAAACIEAEAAECECAAAACJEAAAAECECAACACBEAAABEiAAAACBCBAAAABEiAAAAiBABAABAhAgAAAAiRAAAABAhAgAAgAgRAAAARIgAAAAgQgQAAAARIgAAAIgQAQAAQIQIAAAAIkQAAAAQIQIAAIAIEQAAAESIAAAAIEIEAAAAESIAAACIEAEAAECECAAAACJEAAAAECECAACACBEAAABEiAAAACBCBAAAABEiAAAAiBABAABAhAgAAAAiRAAAABAhAgAAgAgRAAAARIgAAAAgQgQAAAARIgAAAIgQAQAAQIQIAAAAIkQAAAAQIQIAAIAIEQAAAESIAAAAIEIEAAAAESIAAACIEAEAAECECAAAACJEAAAAECECAACACBEAAABEqEgAuKE9CgAAMFJFAmBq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" />
+    <title>Principal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+    <style>
+      * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+      :root {
+        --bg: #000000;
+        --header: #232327;
+        --card: #1e1e21;
+        --text: #f4f2f5;
+        --label: #e6e3e8;
+        --muted: #9a969c;
+        --faint: #8a868e;
+        --line: #3a373c;
+        --select-border: #8f8b92;
+        --select-bg: #1e1e21;
+        --blue: #0066ff;
+        --blue-bright: #3476f1;
+        --green: #63a963;
+        --nav: #1b1b1e;
+        --sheet: #1c1a1f;
+        --input-bg: #121014;
+      }
+      html[data-theme="light"] {
+        --bg: #f2f2f4;
+        --header: #ffffff;
+        --card: #ffffff;
+        --text: #17151a;
+        --label: #2b2830;
+        --muted: #6e6a72;
+        --faint: #8a868e;
+        --line: #e2e0e5;
+        --select-border: #b9b5be;
+        --select-bg: #ffffff;
+        --nav: #ffffff;
+        --sheet: #ffffff;
+        --input-bg: #f2f2f4;
+      }
+      html, body { margin: 0; padding: 0; }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        padding-bottom: calc(72px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      button, select, input { font-family: inherit; }
+      button { cursor: pointer; }
+      .col { max-width: 460px; margin: 0 auto; }
+
+      /* ---------- Header ---------- */
+      header {
+        position: sticky; top: 0; z-index: 20;
+        background: var(--header);
+        padding-top: env(safe-area-inset-top, 0px);
+      }
+      .header-in {
+        max-width: 460px; margin: 0 auto;
+        height: 58px; padding: 0 16px;
+        display: flex; align-items: center; justify-content: space-between;
+        position: relative;
+      }
+      .brand {
+        display: flex; align-items: center; gap: 6px;
+        background: none; border: 0; padding: 6px 2px; margin-left: -2px;
+        color: var(--text); min-height: 40px;
+      }
+      /* Símbolo em vetor, fundo transparente: sem caixa/borda preta */
+      .brand .logo-mark { width: 27px; height: 27px; display: block; flex: none; }
+      .brand .brand-name {
+        font-family: "Poppins", "Inter", -apple-system, sans-serif;
+        font-size: 26px; font-weight: 300; letter-spacing: -1px; line-height: 1;
+        transform: translateY(1px);
+      }
+      .brand .brand-name .wm-strong, .sidebar-wordmark .wm-strong { font-weight: 600; }
+      .header-title {
+        position: absolute; left: 50%; transform: translateX(-50%);
+        font-size: 15px; font-weight: 400; color: var(--label); white-space: nowrap;
+      }
+      .header-actions { display: flex; align-items: center; gap: 6px; }
+      .icon-btn {
+        background: none; border: 0; color: var(--text);
+        width: 40px; height: 40px; display: grid; place-items: center; padding: 0;
+      }
+      .icon-btn svg { width: 22px; height: 22px; display: block; }
+      .icon-btn.active { color: var(--blue-bright); }
+
+      /* ---------- Layout / cards ---------- */
+      main { padding: 14px 14px 10px; display: flex; flex-direction: column; gap: 13px; }
+      .card { background: var(--card); border-radius: 10px; padding: 22px 20px 24px; position: relative; }
+
+      /* Resumo */
+      .resumo { padding: 20px 18px 22px; }
+      .resumo-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+      .resumo h1 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.2px; }
+      .resumo .updated { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+      .btn-atualizar {
+        background: var(--blue); color: #fff; border: 0; border-radius: 7px;
+        font-size: 14px; font-weight: 500; padding: 0 30px; height: 40px; flex: none;
+        transition: opacity .15s ease;
+      }
+      .btn-atualizar.loading { opacity: .45; }
+      .divider { border: 0; border-top: 1px solid var(--line); margin: 16px 0 16px; }
+      .filters { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 10px; }
+      .field { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+      .field.full { grid-column: 1 / -1; }
+      .field label { font-size: 13px; color: var(--label); display: flex; align-items: center; gap: 5px; white-space: nowrap; }
+      .field label .mini-info { color: var(--faint); display: inline-grid; place-items: center; }
+      .field label .mini-info svg { width: 14px; height: 14px; display: block; }
+      .select-wrap { position: relative; }
+      .select-wrap select {
+        width: 100%; height: 43px; appearance: none; -webkit-appearance: none;
+        background: var(--select-bg); color: var(--text);
+        border: 1px solid var(--select-border); border-radius: 7px;
+        font-size: 15px; padding: 0 34px 0 13px; outline: none;
+      }
+      .select-wrap select:focus { border-color: var(--text); box-shadow: 0 0 0 1px var(--text); }
+      .select-wrap::after {
+        content: ""; position: absolute; right: 14px; top: 50%;
+        width: 8px; height: 8px; pointer-events: none;
+        border-right: 1.6px solid var(--muted); border-bottom: 1.6px solid var(--muted);
+        transform: translateY(-70%) rotate(45deg);
+      }
+
+      /* Metric cards */
+      .metric .m-label { font-size: 15px; color: var(--label); padding-right: 28px; }
+      .metric .m-value {
+        margin-top: 9px; font-size: 26px; font-weight: 700; letter-spacing: -0.3px;
+        color: var(--text); line-height: 1.15; word-break: break-word;
+      }
+      .metric.green .m-label, .metric.green .m-value { color: var(--green); }
+      .metric .m-value.editable { cursor: pointer; }
+      body.editing .metric .m-value.editable,
+      body.editing .legend-item,
+      body.editing .brand .brand-name {
+        outline: 1.5px dashed var(--blue-bright); outline-offset: 4px; border-radius: 4px;
+      }
+      .info-btn {
+        position: absolute; top: 16px; right: 14px;
+        background: none; border: 0; color: var(--faint);
+        width: 36px; height: 36px; display: grid; place-items: center; padding: 0;
+      }
+      .metric.green .info-btn { color: var(--green); }
+      .info-btn svg { width: 16px; height: 16px; display: block; }
+
+      /* Donut */
+      .donut-card { padding-bottom: 26px; }
+      .donut-card .m-label { font-size: 17px; color: var(--label); }
+      .donut-wrap { position: relative; width: 262px; height: 262px; margin: 34px auto 0; }
+      .donut-wrap svg { width: 100%; height: 100%; display: block; transform: rotate(-90deg); }
+      .donut-center {
+        position: absolute; inset: 0; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; gap: 3px; pointer-events: none;
+      }
+      .donut-center .total-label { font-size: 13px; color: var(--muted); }
+      .donut-center .total-value { font-size: 20px; font-weight: 600; color: var(--text); }
+      .donut-pct { text-align: center; margin-top: 20px; font-size: 16px; font-weight: 500; color: var(--text); }
+      .legend {
+        margin-top: 16px; display: grid; grid-template-columns: repeat(4, 1fr);
+      }
+      .legend-item {
+        background: none; border: 0; color: var(--label);
+        display: flex; flex-direction: column; align-items: center; gap: 8px;
+        font-size: 14px; padding: 8px 2px; min-height: 52px;
+      }
+      .legend-item .dot { width: 9px; height: 9px; border-radius: 50%; display: block; }
+
+      /* ---------- Bottom nav ---------- */
+      nav.bottom {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+        background: var(--nav);
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      .nav-in {
+        max-width: 460px; margin: 0 auto; height: 62px;
+        display: grid; grid-template-columns: repeat(4, 1fr); align-items: center;
+      }
+      .nav-btn {
+        background: none; border: 0; color: var(--text);
+        height: 52px; display: grid; place-items: center; padding: 0;
+      }
+      .nav-btn svg { width: 25px; height: 25px; display: block; }
+      .nav-btn.active { color: var(--blue-bright); }
+
+      /* ---------- Edit sheet ---------- */
+      .overlay {
+        position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.62);
+        display: none; align-items: flex-end; justify-content: center;
+      }
+      .overlay.open { display: flex; }
+      .sheet {
+        width: 100%; max-width: 460px; background: var(--sheet);
+        border-radius: 18px 18px 0 0; padding: 22px 20px calc(20px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      .sheet h2 { margin: 0 0 4px; font-size: 17px; font-weight: 600; }
+      .sheet .sheet-hint { margin: 0 0 16px; font-size: 13px; color: var(--muted); line-height: 1.45; }
+      .sheet input {
+        width: 100%; height: 54px; border-radius: 9px; border: 1px solid var(--select-border);
+        background: var(--input-bg); color: var(--text);
+        font-size: 20px; font-weight: 600; padding: 0 14px; outline: none;
+      }
+      .sheet input:focus { border-color: var(--blue-bright); box-shadow: 0 0 0 1px var(--blue-bright); }
+      .sheet-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+      .btn-cancel {
+        height: 48px; border-radius: 8px; border: 1px solid var(--select-border);
+        background: none; color: var(--text); font-size: 15px; font-weight: 500;
+      }
+      .btn-save {
+        height: 48px; border-radius: 8px; border: 0;
+        background: var(--blue); color: #fff; font-size: 15px; font-weight: 600;
+      }
+
+      /* ---------- Celular: interface da print ---------- */
+      .fab-copy { display: none; }
+      .custom-period { display: none; }
+      @media (max-width: 1023px) {
+        body { background: #111113; }
+        .header-in { padding: 0 14px; }
+        .brand .brand-name { font-weight: 300; }
+        .header-account {
+          background: none; border: 0; color: #ececee;
+          display: flex; align-items: center; gap: 6px;
+          font-size: 16px; font-weight: 400; padding: 8px 2px; min-height: 42px;
+          white-space: nowrap;
+        }
+        .header-account svg { width: 14px; height: 14px; display: block; flex: none; }
+        body.editing .header-account { outline: 1.5px dashed var(--blue-bright); outline-offset: 2px; border-radius: 4px; }
+        .header-actions { gap: 2px; }
+        .icon-btn { width: 38px; }
+        .icon-btn svg { width: 23px; height: 23px; }
+
+        main { padding: 16px 14px 12px; gap: 14px; }
+        .card { border-radius: 11px; padding: 22px 20px 24px; }
+        .resumo { padding: 24px 18px 22px; }
+        .resumo-top { flex-wrap: wrap; align-items: center; }
+        .resumo-top > div { display: contents; }
+        .resumo h1 { flex: 1 1 100%; font-size: 27px; font-weight: 500; letter-spacing: -0.2px; margin-bottom: 16px; }
+        .resumo .updated { flex: 1 1 auto; margin: 0; font-size: 15px; color: #dedee2; white-space: nowrap; }
+        .btn-atualizar { height: 44px; min-width: 122px; padding: 0 24px; font-size: 15px; border-radius: 6px; }
+        .divider { border-top-color: #45454a; margin: 18px 0; }
+        .filters { gap: 18px 10px; }
+        .field { gap: 9px; }
+        .field label { font-size: 13.5px; color: #d9d9de; min-width: 0; }
+        .field label .label-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .field label .mini-info { flex: none; }
+        .field label .mini-info svg { width: 15px; height: 15px; }
+        .select-wrap select {
+          height: 48px; font-size: 14.5px; padding: 0 32px 0 13px;
+          border-color: #7c7c82; border-radius: 7px;
+        }
+        .select-wrap select:focus { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue); }
+        .select-wrap::after {
+          right: 13px; width: 0; height: 0; border: 0;
+          border-left: 5px solid transparent; border-right: 5px solid transparent;
+          border-top: 6px solid #c9c9cf; transform: translateY(-50%);
+        }
+        .metric .m-label { font-size: 15.5px; }
+        .metric .m-value { font-size: 28px; margin-top: 10px; }
+
+        /* Barra de baixo: 7 ícones, todos inteiros */
+        .nav-in { height: 64px; grid-template-columns: repeat(7, 1fr); padding: 0 8px; }
+        .nav-btn { height: 56px; }
+        .nav-btn svg { width: 27px; height: 27px; }
+
+        /* Botão azul flutuante (prancheta) */
+        .fab-copy {
+          display: grid; place-items: center;
+          position: fixed; right: 16px; z-index: 21;
+          bottom: calc(78px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+          width: 54px; height: 54px; border: 0; border-radius: 12px;
+          background: var(--blue); color: #fff;
+          box-shadow: 0 6px 18px rgba(0,0,0,.45);
+        }
+        .fab-copy svg { width: 27px; height: 27px; display: block; }
+      }
+      /* ---------- Desktop (computador) ---------- */
+      .desktop-sidebar, .desktop-topbar, .desktop-only { display: none; }
+      @media (min-width: 1024px) {
+        :root {
+          --sidebar-w: 218px;
+          --desk-bg: #141b2d;
+          --desk-sidebar: #1f2942;
+          --desk-topbar: #232f4a;
+          --desk-card: #28334e;
+          --desk-card2: #232e46;
+          --desk-line: rgba(255,255,255,.07);
+          --desk-line2: rgba(255,255,255,.22);
+          --desk-input: rgba(8,12,24,.38);
+          --desk-text: #ffffff;
+          --desk-label: #d9e0ec;
+          --desk-muted: #94a2ba;
+          --desk-green: #3fe05c;
+          --desk-blue: #0d7bff;
+          --desk-hover: rgba(255,255,255,.06);
+          --desk-track: rgba(255,255,255,.12);
+          --desk-premiados: #2ea3ff;
+        }
+        html[data-theme="light"] {
+          --desk-bg: #eef1f7; --desk-sidebar: #ffffff; --desk-topbar: #ffffff;
+          --desk-card: #ffffff; --desk-card2: #f7f9fc; --desk-line: #dde3ee;
+          --desk-line2: #c4cede; --desk-input: #ffffff; --desk-text: #141a28;
+          --desk-label: #3c465c; --desk-muted: #68738c; --desk-green: #0f9d4c;
+          --desk-hover: #eef2fa; --desk-track: #e2e8f2; --desk-premiados: #0b5cff;
+        }
+        html[data-theme="natal"] {
+          --desk-bg: #10233b; --desk-card: #1d3a55; --desk-card2: #17304a;
+          --desk-topbar: #1a3550; --desk-blue: #0d9d5c;
+        }
+        body { background: var(--desk-bg); color: var(--desk-text); padding-bottom: 0; }
+        header, nav.bottom, .card-mrr, .fab-copy { display: none; }
+
+        .desktop-sidebar {
+          display: block; position: fixed; left: 0; top: 0; bottom: 0; z-index: 30;
+          width: var(--sidebar-w);
+          background: linear-gradient(180deg, #263350 0%, #202a43 45%, #1b2439 100%);
+          padding: 20px 12px 24px; overflow-y: auto; scrollbar-width: thin;
+        }
+        html[data-theme="light"] .desktop-sidebar { background: var(--desk-sidebar); border-right: 1px solid var(--desk-line); }
+        html[data-theme="natal"] .desktop-sidebar { background: linear-gradient(180deg,#14532d,#10233b); }
+        .sidebar-brand { display: flex; align-items: center; gap: 7px; padding: 0 4px 0 8px; margin-bottom: 22px; color: #fff; }
+        html[data-theme="light"] .sidebar-brand { color: var(--desk-text); }
+        .sidebar-brand .logo-mark { width: 33px; height: 33px; display: block; flex: none; }
+        .sidebar-wordmark {
+          font-family: "Poppins", "Inter", -apple-system, sans-serif;
+          font-size: 31px; font-weight: 300; letter-spacing: -1.1px; line-height: 1;
+          white-space: nowrap; transform: translateY(1px);
+        }
+        .sidebar-collapse { color: var(--desk-label); display: grid; place-items: center; margin-left: auto; flex: none; }
+        .sidebar-collapse svg { width: 19px; height: 19px; display: block; }
+        .side-menu { display: flex; flex-direction: column; gap: 2px; }
+        .side-item {
+          display: flex; align-items: center; gap: 13px; width: 100%;
+          background: none; border: 0; border-radius: 6px; text-align: left;
+          color: #d3dbe9; font-size: 14px; font-weight: 500;
+          padding: 8px 12px; min-height: 38px; white-space: nowrap; position: relative;
+        }
+        html[data-theme="light"] .side-item { color: var(--desk-label); }
+        .side-item svg { width: 20px; height: 20px; flex: none; display: block; }
+        .side-item:hover { background: var(--desk-hover); color: #fff; }
+        html[data-theme="light"] .side-item:hover { color: var(--desk-text); }
+        .side-item.active { background: var(--desk-blue); color: #fff; font-weight: 600; }
+
+        .desktop-topbar {
+          display: flex; align-items: center; justify-content: space-between; gap: 16px;
+          position: fixed; left: var(--sidebar-w); right: 0; top: 0; height: 58px; z-index: 30;
+          background: var(--desk-topbar); padding: 0 22px;
+        }
+        .topbar-left { display: flex; align-items: center; gap: 10px; min-width: 0; position: relative; }
+        .topbar-title { font-size: 16.5px; font-weight: 700; letter-spacing: -0.1px; white-space: nowrap; margin-right: 8px; }
+        .topbar-icon {
+          background: none; border: 0; color: var(--desk-text);
+          width: 32px; height: 32px; display: grid; place-items: center; padding: 0; border-radius: 6px;
+        }
+        .topbar-icon:hover { background: var(--desk-hover); }
+        .topbar-icon.active { color: var(--desk-premiados); }
+        .topbar-icon svg { width: 21px; height: 21px; display: block; }
+        .topbar-right { display: flex; align-items: center; gap: 20px; flex: none; }
+        .lang-btn { display: flex; align-items: center; gap: 7px; background: none; border: 0; padding: 6px 2px; color: var(--desk-text); font-size: 13.5px; font-weight: 700; }
+        .lang-btn svg.flag { width: 24px; height: 17px; border-radius: 3px; display: block; }
+        .premiados-wrap { display: flex; flex-direction: column; gap: 5px; }
+        .premiados {
+          display: flex; align-items: center; gap: 7px; background: none; border: 0; padding: 0;
+          color: var(--desk-premiados); font-size: 14px; font-weight: 600; white-space: nowrap;
+        }
+        .premiados svg { width: 17px; height: 17px; display: block; }
+        .premiados .premiados-info { color: var(--desk-muted); display: grid; place-items: center; }
+        .premiados .premiados-info svg { width: 15px; height: 15px; }
+        .premiados .premiados-value { color: var(--desk-text); font-weight: 700; margin-left: 6px; }
+        .premiados-bar { height: 6px; border-radius: 99px; background: rgba(255,255,255,.16); overflow: hidden; }
+        html[data-theme="light"] .premiados-bar { background: var(--desk-track); }
+        .premiados-fill { height: 100%; width: 0; border-radius: 99px; background: var(--desk-premiados); }
+        .topbar-user {
+          display: flex; align-items: center; gap: 11px; flex: none;
+          background: none; border: 0; padding: 4px 0 4px 4px; color: var(--desk-text); text-align: right;
+        }
+        .topbar-user-text { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; line-height: 1.1; }
+        .topbar-user-name { font-size: 13px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; white-space: nowrap; }
+        .topbar-user-role { font-size: 11px; font-weight: 500; color: var(--desk-muted); white-space: nowrap; }
+        .topbar-avatar {
+          width: 40px; height: 40px; border-radius: 50%; flex: none;
+          display: grid; place-items: center; background: var(--desk-blue); color: #fff;
+          font-size: 15px; font-weight: 700; line-height: 1;
+        }
+        /* Aparência (popover) */
+        .aparencia {
+          display: none; position: absolute; top: 46px; left: 150px; z-index: 40;
+          background: linear-gradient(180deg, #263350, #202a43);
+          border: 1px solid rgba(255,255,255,.16); border-radius: 12px;
+          padding: 16px 18px 14px; box-shadow: 0 14px 36px rgba(0,0,0,.4);
+        }
+        html[data-theme="light"] .aparencia { background: #fff; border-color: var(--desk-line); }
+        .aparencia.open { display: block; }
+        .aparencia h3 { margin: 0 0 14px; font-size: 13px; font-weight: 700; letter-spacing: .8px; color: var(--desk-text); }
+        .aparencia-opts { display: flex; gap: 14px; }
+        .aparencia-opt { background: none; border: 0; padding: 0; color: var(--desk-text); font-size: 13px; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+        .aparencia-thumb { width: 74px; height: 58px; border-radius: 8px; position: relative; border: 2px solid transparent; overflow: hidden; }
+        .aparencia-opt.sel .aparencia-thumb { border-color: var(--desk-blue); }
+        .thumb-claro { background: #ffffff; }
+        .thumb-escuro { background: linear-gradient(180deg,#28334e,#141b2d); }
+        .thumb-natal { background: linear-gradient(180deg,#14532d,#10233b); }
+        .aparencia-thumb::before { content:""; position:absolute; left:10px; right:10px; top:14px; height:7px; border-radius:3px; background:rgba(128,145,180,.55); box-shadow: 0 13px 0 rgba(128,145,180,.4), 0 26px 0 rgba(128,145,180,.3); }
+        .thumb-claro::before { background:#d7deeb; box-shadow: 0 13px 0 #e3e9f4, 0 26px 0 #edf1f8; }
+        .aparencia-check {
+          display: none; position: absolute; top: 4px; right: 4px; width: 20px; height: 20px;
+          border-radius: 50%; background: var(--desk-blue); color: #fff;
+          font-size: 12px; font-weight: 700; place-items: center; line-height: 1;
+        }
+        .aparencia-opt.sel .aparencia-check { display: grid; }
+
+        main.col {
+          max-width: none; margin-left: var(--sidebar-w);
+          padding: 74px 16px 28px;
+          display: grid; gap: 12px; align-items: stretch;
+          grid-template-columns: repeat(12, minmax(0, 1fr));
+          grid-template-areas:
+            "resumo resumo resumo resumo resumo resumo resumo resumo resumo resumo resumo resumo"
+            "liquido liquido liquido liquido gastos gastos gastos roas roas lucro lucro lucro"
+            "produto produto produto produto pendentes pendentes pendentes roi roi custos custos custos"
+            "produto produto produto produto reembolsadas reembolsadas reembolsadas margem margem despesas despesas despesas"
+            "pagamento pagamento pagamento pagamento impvendas impvendas impvendas reembolso reembolso taxas taxas taxas"
+            "pagamento pagamento pagamento pagamento imptotal imptotal imptotal chargeback chargeback impmeta impmeta impmeta"
+            "pagamento pagamento pagamento pagamento bruto bruto bruto cpa cpa aprovacao aprovacao aprovacao"
+            "fonte fonte fonte fonte devolvidas devolvidas devolvidas . . aprovacao aprovacao aprovacao"
+            "funil funil funil funil funil funil funil funil funil funil funil funil";
+        }
+        .resumo { grid-area: resumo; }
+        .card-lucro { grid-area: lucro; }
+        .card-roi { grid-area: roi; }
+        .card-pendentes { grid-area: pendentes; }
+        .card-donut { grid-area: pagamento; }
+        .card-margem { grid-area: margem; }
+        .card-roas { grid-area: roas; }
+        .card-liquido { grid-area: liquido; }
+        .card-produto { grid-area: produto; }
+        .card-gastos { grid-area: gastos; }
+        .card-fonte { grid-area: fonte; }
+        .card-reembolsos { grid-area: reembolso; }
+        .card-bruto { grid-area: bruto; }
+        .card-cpa { grid-area: cpa; }
+        .card-reembolsadas { grid-area: reembolsadas; }
+        .card-chargeback { grid-area: chargeback; }
+        .card-custos { grid-area: custos; }
+        .card-despesas { grid-area: despesas; }
+        .card-taxas { grid-area: taxas; }
+        .card-devolvidas { grid-area: devolvidas; }
+        .card-funil { grid-area: funil; }
+        .card-impvendas { grid-area: impvendas; }
+        .card-imptotal { grid-area: imptotal; }
+        .card-impmeta { grid-area: impmeta; }
+        .card-aprovacao { grid-area: aprovacao; }
+        .desktop-only { display: block; }
+
+        .card {
+          background: linear-gradient(180deg, var(--desk-card) 0%, var(--desk-card2) 100%);
+          border: 1px solid var(--desk-line); border-radius: 7px;
+          padding: 16px 18px; min-height: 90px;
+        }
+        .resumo { padding: 18px 20px 16px; min-height: 0; }
+        .resumo-top { align-items: center; }
+        .resumo-top > div { display: contents; }
+        .resumo h1 { font-size: 19px; font-weight: 700; margin-right: auto; }
+        .resumo .updated { margin: 0; font-size: 14px; color: var(--desk-label); white-space: nowrap; }
+        .btn-atualizar { background: var(--desk-blue); height: 42px; min-width: 150px; padding: 0 26px; font-size: 14.5px; font-weight: 600; border-radius: 6px; margin-left: 18px; }
+        .divider { border-top-color: rgba(255,255,255,.12); margin: 15px 0 15px; }
+        html[data-theme="light"] .divider { border-top-color: var(--desk-line); }
+        .filters { grid-template-columns: 1.55fr 1.05fr 1.05fr 1fr 1.15fr; gap: 16px; margin-top: 0; }
+        .field { gap: 8px; }
+        .field.full { grid-column: auto; }
+        .filters .field:nth-child(1) { order: 1; }
+        .filters .field:nth-child(2) { order: 2; }
+        .filters .field:nth-child(5) { order: 3; }
+        .filters .field:nth-child(3) { order: 4; }
+        .filters .field:nth-child(4) { order: 5; }
+        .field label { font-size: 13.5px; font-weight: 600; color: var(--desk-label); }
+        .select-wrap select {
+          height: 44px; font-size: 14.5px; padding: 0 32px 0 13px; border-radius: 6px;
+          background: var(--desk-input); color: var(--desk-text); border-color: var(--desk-line2);
+        }
+        .select-wrap select:focus { border-color: var(--desk-blue); box-shadow: 0 0 0 1px var(--desk-blue); }
+        .select-wrap::after {
+          right: 13px; width: 0; height: 0; border: 0;
+          border-left: 5px solid transparent; border-right: 5px solid transparent;
+          border-top: 6px solid var(--desk-muted); transform: translateY(-50%);
+        }
+        .custom-period { display: none; margin-top: 10px; }
+        .custom-period.show { display: block; }
+        .custom-period input {
+          width: 100%; height: 44px; border-radius: 6px; border: 1px solid var(--desk-line2);
+          background: var(--desk-input); color: var(--desk-text); font-size: 14.5px; padding: 0 13px; outline: none;
+        }
+        .mais-filtros {
+          display: flex; justify-content: flex-end; margin-top: 10px;
+        }
+        .mais-filtros button {
+          background: none; border: 0; color: var(--desk-label);
+          font-size: 13.5px; font-weight: 600; padding: 4px 2px;
+          display: flex; align-items: center; gap: 6px;
+        }
+        .mais-filtros svg { width: 14px; height: 14px; display: block; transition: transform .15s ease; }
+        .mais-filtros.open svg { transform: rotate(180deg); }
+
+        .metric .m-label { font-size: 14px; font-weight: 600; color: var(--desk-label); }
+        .metric .m-value { font-size: 22px; font-weight: 700; margin-top: 8px; color: var(--desk-text); }
+        .metric.green .m-label, .metric.green .m-value { color: var(--desk-green); }
+        .info-btn { top: 13px; right: 12px; width: 28px; height: 28px; color: var(--desk-muted); }
+        .metric.green .info-btn { color: var(--desk-green); }
+        .info-btn svg { width: 16px; height: 16px; }
+
+        .donut-card { padding: 18px 20px; }
+        .donut-card .m-label, .card-produto .m-label, .card-fonte .m-label, .card-funil .m-label, .card-aprovacao .m-label { font-size: 16.5px; font-weight: 700; color: var(--desk-text); }
+        .donut-wrap { width: 210px; height: 210px; margin: 26px auto 4px; }
+        .donut-wrap svg > circle { stroke: var(--desk-track); }
+        .donut-center .total-label { color: var(--desk-label); font-size: 14px; }
+        .donut-center .total-value { color: var(--desk-text); font-size: 19px; }
+        .donut-pct { display: none; }
+        .legend { margin-top: 18px; padding: 0 4px; }
+        .legend-item { flex-direction: row; justify-content: center; font-size: 13px; color: var(--desk-label); min-height: 0; padding: 5px 2px; gap: 7px; }
+        .legend-item .dot { width: 9px; height: 9px; flex: none; }
+
+        .breakdown-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 26px; }
+        .breakdown-name { font-size: 14px; font-weight: 550; color: var(--desk-text); cursor: pointer; word-break: break-word; }
+        .breakdown-right { display: flex; align-items: center; gap: 9px; flex: none; }
+        .breakdown-count { font-size: 14px; font-weight: 650; color: var(--desk-text); }
+        .mini-ring { width: 32px; height: 32px; display: block; transform: rotate(-90deg); }
+        .mini-ring .ring-track { stroke: var(--desk-track); }
+        .breakdown-pct { font-size: 12.5px; color: var(--desk-muted); min-width: 48px; text-align: right; }
+        .empty-note { margin-top: 22px; font-size: 14.5px; color: var(--desk-label); display: none; }
+
+        .aprovacao-rows { margin-top: 20px; display: flex; flex-direction: column; gap: 18px; }
+        .aprovacao-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .aprovacao-name { font-size: 14px; color: var(--desk-label); }
+        .aprovacao-right { display: flex; align-items: center; gap: 9px; }
+        .aprovacao-value { font-size: 14px; font-weight: 650; color: var(--desk-text); cursor: pointer; min-width: 52px; text-align: right; }
+
+        .funnel-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 16px; }
+        .funnel-stage { padding: 2px 16px; border-left: 1px solid var(--desk-line); min-width: 0; }
+        .funnel-stage:first-child { padding-left: 0; border-left: 0; }
+        .funnel-name { font-size: 12px; color: var(--desk-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .funnel-count { font-size: 20px; font-weight: 650; color: var(--desk-text); margin-top: 6px; cursor: pointer; }
+        .funnel-pct { font-size: 12px; color: var(--desk-muted); margin-top: 4px; }
+
+        body.editing .funnel-count,
+        body.editing .breakdown-name,
+        body.editing .premiados-value,
+        body.editing .topbar-user-name,
+        body.editing .aprovacao-value {
+          outline: 1.5px dashed var(--desk-premiados); outline-offset: 3px; border-radius: 4px;
+        }
+        /* Olho: valores viram ***** igual ao vídeo */
+        body.values-hidden .metric .m-value,
+        body.values-hidden .donut-center .total-value,
+        body.values-hidden .funnel-count,
+        body.values-hidden .breakdown-count,
+        body.values-hidden .premiados-value,
+        body.values-hidden .aprovacao-value { color: transparent !important; position: relative; }
+        body.values-hidden .metric .m-value::after,
+        body.values-hidden .donut-center .total-value::after,
+        body.values-hidden .funnel-count::after,
+        body.values-hidden .breakdown-count::after,
+        body.values-hidden .premiados-value::after,
+        body.values-hidden .aprovacao-value::after {
+          content: "*****"; color: var(--desk-text); position: absolute; left: 0; top: 0;
+        }
+        body.values-hidden .donut-center .total-value::after { left: 50%; transform: translateX(-50%); }
+        body.values-hidden .aprovacao-value::after { left: auto; right: 0; }
+
+        .overlay { align-items: center; }
+        .sheet { max-width: 440px; border-radius: 14px; margin: 0 16px; }
+      }
+      @media (min-width: 1024px) and (max-width: 1180px) {
+        :root { --sidebar-w: 198px; }
+        main.col { padding-left: 14px; padding-right: 14px; }
+        .metric .m-value { font-size: 19px; }
+        .donut-wrap { width: 172px; height: 172px; }
+        .side-item { font-size: 12.5px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { transition: none !important; }
+      }
+    </style>
+      <link rel="manifest" href="manifest.json" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  </head>
+  <body>
+    <header>
+      <div class="header-in">
+        <button class="brand" id="brandBtn" type="button" aria-label="Editar nome da marca">
+          <svg class="logo-mark" viewBox="14 8 596 596" aria-hidden="true" focusable="false"><defs><linearGradient id="utmBlueM" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18c8f5"/><stop offset="1" stop-color="#005cff"/></linearGradient></defs><path fill="currentColor" d="M26 22h187v383h-93a94 94 0 0 1-94-94Z"/><path fill="currentColor" d="M408 26 596 214v307a72 72 0 0 1-72 72H289a72 72 0 0 1-72-72V405h191Z"/><path fill="url(#utmBlueM)" d="M442 20h156v156Z"/></svg>
+          <span class="brand-name" id="brandName"><span class="wm-strong">utm</span>ify</span>
+        </button>
+        <button class="header-account" id="accountBtn" type="button" aria-label="Editar nome da conta"><span id="accountName">adspogere</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 8.5 12 15.5 19 8.5l-1.8-1.8L12 11.9 6.8 6.7Z"/></svg></button>
+        <div class="header-actions">
+          <button class="icon-btn" id="editToggle" type="button" aria-label="Editar valores">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+          </button>
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Alternar tema">
+            <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Sidebar (computador) -->
+    <aside class="desktop-sidebar" aria-label="Menu">
+      <div class="sidebar-brand">
+        <svg class="logo-mark" viewBox="14 8 596 596" aria-hidden="true" focusable="false"><defs><linearGradient id="utmBlueD" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18c8f5"/><stop offset="1" stop-color="#005cff"/></linearGradient></defs><path fill="currentColor" d="M26 22h187v383h-93a94 94 0 0 1-94-94Z"/><path fill="currentColor" d="M408 26 596 214v307a72 72 0 0 1-72 72H289a72 72 0 0 1-72-72V405h191Z"/><path fill="url(#utmBlueD)" d="M442 20h156v156Z"/></svg>
+        <span class="sidebar-wordmark" id="brandNameDesk"><span class="wm-strong">utm</span>ify</span>
+        <span class="sidebar-collapse" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m14.5 8.5-4 3.5 4 3.5"/></svg></span>
+      </div>
+      <nav class="side-menu" id="sideMenu">
+        <button class="side-item active" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>Resumo</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 4H14a4 4 0 0 0-4 4v2H7.5v3H10v7h3.2v-7h2.7l.5-3h-3.2V8.3c0-.7.4-1.3 1.2-1.3h2.1Z"/></svg>Meta</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5Z" fill="currentColor" stroke="none"/></svg>Google</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="3"/><path d="m15.5 10.5 6-3.5v10l-6-3.5"/></svg>Kwai</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>TikTok</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg>Taboola</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5a3 3 0 0 1 6 0"/></svg>UTMs</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>Integrações</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7Z"/></svg>Regras</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.6"/><circle cx="17" cy="17" r="2.6"/></svg>Taxas</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5v19M16.5 6.2c-.8-1.2-2.5-1.9-4.5-1.9-2.8 0-4.7 1.4-4.7 3.4 0 4.6 9.6 2.4 9.6 6.9 0 2-2.1 3.4-4.9 3.4-2.2 0-4-.9-4.8-2.3"/></svg>Despesas</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8L19 7.5V21a.5.5 0 0 1-.5.5h-12A.5.5 0 0 1 6 21Z"/><path d="M14 2.5v5h5M9 13h6M9 17h6"/></svg>Relatórios</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.6H7a1.8 1.8 0 0 1-1.8-1.6Z"/><path d="M8.5 11V6.5a3.5 3.5 0 0 1 7 0V11"/></svg>Pedidos</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12h4l2.5-6 4 12 2.5-6h6"/></svg>Eventos</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9a6 6 0 1 0-12 0c0 6-2.5 7-2.5 7h17S18 15 18 9Z"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg>Notificações</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19"/></svg>Assinatura</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg>Minha conta</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg>Avançado</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.8 18-3.7-7.5L3 9.8Z"/></svg>Indique e Ganhe 10%</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3A2.6 2.6 0 1 1 12 12.6V14"/><circle cx="12" cy="17.2" r="0.7" fill="currentColor"/></svg>Suporte</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7l-5.4 2.9 1.1-6L3.2 9.4l6.1-.8Z"/></svg>Novidades</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>Aplicativo</button>
+        <button class="side-item" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 1 1 2.5 6"/><path d="M3.5 22v-5.5H9"/><path d="M12 7.5V12l3 2"/></svg>Retrospectiva</button>
+      </nav>
+    </aside>
+
+    <!-- Topo (computador) -->
+    <div class="desktop-topbar">
+      <div class="topbar-left">
+        <span class="topbar-title">Dashboard - Principal</span>
+        <button class="topbar-icon" id="eyeToggle" type="button" aria-label="Ocultar valores">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+        </button>
+        <button class="topbar-icon" id="themeToggleDesk" type="button" aria-label="Aparência">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2.1 0-1-.7-1.5-.7-2.4 0-.9.8-1.5 1.9-1.5H17a4.5 4.5 0 0 0 4.5-4.5C21.3 6.4 17.1 3 12 3Z"/><circle cx="7.5" cy="10.5" r="1" fill="currentColor" stroke="none"/><circle cx="11" cy="7" r="1" fill="currentColor" stroke="none"/><circle cx="15.5" cy="9" r="1" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <div class="aparencia" id="aparenciaPop" role="dialog" aria-label="Aparência">
+          <h3>APARÊNCIA</h3>
+          <div class="aparencia-opts">
+            <button class="aparencia-opt" type="button" data-theme-opt="light"><span class="aparencia-thumb thumb-claro"><span class="aparencia-check">✓</span></span>Claro</button>
+            <button class="aparencia-opt" type="button" data-theme-opt="dark"><span class="aparencia-thumb thumb-escuro"><span class="aparencia-check">✓</span></span>Escuro</button>
+            <button class="aparencia-opt" type="button" data-theme-opt="natal"><span class="aparencia-thumb thumb-natal"><span class="aparencia-check">✓</span></span>Natal</button>
+          </div>
+        </div>
+        <button class="topbar-icon" id="editToggleDesk" type="button" aria-label="Editar valores">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h6"/><path d="m21.5 2.5-9.6 9.6"/><path d="M15 3h6v6"/></svg>
+        </button>
+      </div>
+      <div class="topbar-right">
+        <button class="lang-btn" type="button" aria-label="Idioma PT-BR">
+          <svg class="flag" viewBox="0 0 24 17" aria-hidden="true"><rect width="24" height="17" fill="#009739"/><path d="M12 2 21.5 8.5 12 15 2.5 8.5Z" fill="#fedd00"/><circle cx="12" cy="8.5" r="3.1" fill="#012169"/></svg>
+          PT-BR
+        </button>
+        <button class="topbar-icon" type="button" aria-label="Notificações">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9a6 6 0 1 0-12 0c0 6-2.5 7-2.5 7h17S18 15 18 9Z"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg>
+        </button>
+        <div class="premiados-wrap">
+        <button class="premiados" id="premiadosBtn" type="button" aria-label="Editar valor de Prêmios">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 0 1-10 0Z"/><path d="M7 5H4a3 3 0 0 0 3.3 4.5M17 5h3a3 3 0 0 1-3.3 4.5M12 14v3.5M8.5 21h7M12 17.5c-1.2 0-2 .8-2.2 3.5h4.4c-.2-2.7-1-3.5-2.2-3.5Z"/></svg>
+          Prêmios
+          <span class="premiados-info" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v5" stroke-linecap="round"/><circle cx="12" cy="8" r="0.6" fill="currentColor"/></svg></span>
+          <span class="premiados-value" id="vPremiados"></span>
+        </button>
+        <div class="premiados-bar" aria-hidden="true"><div class="premiados-fill" id="premiadosFill"></div></div>
+        </div>
+        <button class="topbar-user" id="userBtn" type="button" aria-label="Editar nome">
+          <span class="topbar-user-text">
+            <span class="topbar-user-name" id="vUserName">KAUAN</span>
+            <span class="topbar-user-role">Usuário</span>
+          </span>
+          <span class="topbar-avatar" id="vUserAvatar" aria-hidden="true">K</span>
+        </button>
+      </div>
+    </div>
+
+    <main class="col">
+      <!-- Resumo -->
+      <section class="card resumo">
+        <div class="resumo-top">
+          <div>
+            <h1>Resumo</h1>
+            <p class="updated" id="updatedText">Atualizado agora mesmo</p>
+          </div>
+          <button class="btn-atualizar" id="btnAtualizar" type="button">Atualizar</button>
+        </div>
+        <hr class="divider" />
+        <div class="filters">
+          <div class="field">
+            <label for="fPeriodo"><span class="label-text">Período de Visualização</span>
+              <span class="mini-info"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v5" stroke-linecap="round"/><circle cx="12" cy="8" r="0.6" fill="currentColor"/></svg></span>
+            </label>
+            <div class="select-wrap">
+              <select id="fPeriodo" data-filter="periodo">
+                <option>Selecione uma opção</option><option>Máximo</option>
+                <option>Hoje</option><option>Ontem</option><option>Últimos 7 dias</option>
+                <option>Esse mês</option><option>Mês passado</option><option>Personalizado</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fConta">Conta de Anúncio</label>
+            <div class="select-wrap">
+              <select id="fConta" data-filter="conta">
+                <option>Qualquer</option><option>Todas</option><option>Conta principal</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fPlataformas">Plataforma</label>
+            <div class="select-wrap">
+              <select id="fPlataformas" data-filter="plataformas">
+                <option>Qualquer</option><option>Meta Ads</option><option>Google Ads</option><option>TikTok Ads</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fProduto">Produto</label>
+            <div class="select-wrap">
+              <select id="fProduto" data-filter="produto">
+                <option>Qualquer</option><option>Produto principal</option>
+              </select>
+            </div>
+          </div>
+          <div class="field full">
+            <label for="fFonte">Fonte de Tráfego</label>
+            <div class="select-wrap">
+              <select id="fFonte" data-filter="fonte">
+                <option>Qualquer</option><option>Meta</option><option>Google</option>
+                <option>Kwai</option><option>TikTok</option><option>Taboola</option><option>Orgânico</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <div class="custom-period" id="customPeriod">
+          <input id="customPeriodInput" type="text" placeholder="dd/mm/aaaa hh:mm" aria-label="Período personalizado" />
+        </div>
+        <div class="mais-filtros desktop-only" id="maisFiltros">
+          <button type="button" id="maisFiltrosBtn">Mais filtros
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Métricas -->
+      <section class="card metric green" data-info="Lucro|Faturamento Bruto − Gastos com anúncios. Calculado automaticamente.">
+        <div class="m-label">Lucro</div>
+        <div class="m-value" id="vLucro"></div>
+      </section>
+
+      <section class="card metric card-mrr" data-info="MRR|Receita recorrente mensal. Toque no valor para editar.">
+        <div class="m-label">MRR</div>
+        <div class="m-value editable" id="vMrr" role="button" tabindex="0" aria-label="Editar MRR"></div>
+      </section>
+
+      <section class="card metric" data-info="Faturamento Bruto|Valor total das vendas no período, antes de descontar os gastos com anúncios. Toque no valor para editar.">
+        <div class="m-label">Faturamento Bruto</div>
+        <div class="m-value editable" id="vBruto" role="button" tabindex="0" aria-label="Editar faturamento bruto"></div>
+      </section>
+
+
+      <section class="card metric green" data-info="ROAS|Faturamento Bruto ÷ Gastos com anúncios. Calculado automaticamente.">
+        <div class="m-label">ROAS</div>
+        <div class="m-value" id="vRoas"></div>
+      </section>
+
+      <section class="card metric" data-info="CPA|Gastos com anúncios ÷ total de vendas. Calculado automaticamente.">
+        <div class="m-label">CPA</div>
+        <div class="m-value" id="vCpa"></div>
+      </section>
+
+      <section class="card metric" data-info="Gastos com anúncios|Total investido em anúncios no período. Toque no valor para editar.">
+        <div class="m-label">Gastos com anúncios</div>
+        <div class="m-value editable" id="vGastos" role="button" tabindex="0" aria-label="Editar gastos com anúncios"></div>
+      </section>
+
+      <section class="card metric" data-info="Faturamento Líquido|Igual ao Lucro: Faturamento Bruto − Gastos com anúncios. Calculado automaticamente.">
+        <div class="m-label">Faturamento Líquido</div>
+        <div class="m-value" id="vLiquido"></div>
+      </section>
+
+      <!-- Vendas por Pagamento -->
+      <section class="card donut-card">
+        <div class="m-label">Vendas por Pagamento</div>
+        <div class="donut-wrap">
+          <svg viewBox="0 0 200 200" aria-hidden="true">
+            <circle cx="100" cy="100" r="80" fill="none" stroke="#232025" stroke-width="40"></circle>
+            <g id="donutSegs"></g>
+          </svg>
+          <div class="donut-center">
+            <span class="total-label">Total</span>
+            <span class="total-value" id="vTotalVendas">307</span>
+          </div>
+        </div>
+        <div class="donut-pct" id="vDonutPct">100.00%</div>
+        <div class="legend" id="legend"></div>
+      </section>
+
+      <section class="card metric">
+        <div class="m-label">Vendas Pendentes</div>
+        <div class="m-value editable" id="vPendentes" role="button" tabindex="0" aria-label="Editar vendas pendentes"></div>
+      </section>
+
+      <section class="card metric green" data-info="ROI|Lucro ÷ Gastos com anúncios × 100. Calculado automaticamente.">
+        <div class="m-label">ROI</div>
+        <div class="m-value" id="vRoi"></div>
+      </section>
+
+      <section class="card metric green" data-info="Margem de Lucro|Lucro ÷ Faturamento Bruto × 100. Calculada automaticamente.">
+        <div class="m-label">Margem</div>
+        <div class="m-value" id="vMargem"></div>
+      </section>
+
+      <section class="card metric">
+        <div class="m-label">Vendas Reembolsadas</div>
+        <div class="m-value editable" id="vReembolsadas" role="button" tabindex="0" aria-label="Editar vendas reembolsadas"></div>
+      </section>
+
+      <section class="card metric" data-info="Chargeback|Percentual de chargebacks no período. Toque no valor para editar.">
+        <div class="m-label">Chargeback</div>
+        <div class="m-value editable" id="vChargeback" role="button" tabindex="0" aria-label="Editar chargeback"></div>
+      </section>
+
+      <section class="card metric">
+        <div class="m-label">Vendas Devolvidas</div>
+        <div class="m-value editable" id="vDevolvidas" role="button" tabindex="0" aria-label="Editar vendas devolvidas"></div>
+      </section>
+
+      <section class="card metric" data-info="Reembolso|Percentual de reembolsos no período. Toque no valor para editar.">
+        <div class="m-label">Reembolsos</div>
+        <div class="m-value editable" id="vReembolso" role="button" tabindex="0" aria-label="Editar reembolso"></div>
+      </section>
+
+      <!-- Cards extras (computador) -->
+      <section class="card metric desktop-only card-produto" data-info="Vendas por Produto|Quantidade de vendas do produto no período. Toque no nome para editar.">
+        <div class="m-label">Vendas por Produto</div>
+        <div class="empty-note" id="produtoEmpty">Nenhuma venda por aqui</div>
+        <div class="breakdown-row" id="produtoRow">
+          <span class="breakdown-name" id="vProdutoNome" role="button" tabindex="0" aria-label="Editar nome do produto"></span>
+          <span class="breakdown-right">
+            <span class="breakdown-count" id="vProdutoCount"></span>
+            <svg class="mini-ring" viewBox="0 0 40 40" aria-hidden="true">
+              <circle class="ring-track" cx="20" cy="20" r="16" fill="none" stroke-width="5"></circle>
+              <circle id="ringProduto" cx="20" cy="20" r="16" fill="none" stroke="#0b5cff" stroke-width="5"></circle>
+            </svg>
+            <span class="breakdown-pct" id="vProdutoPct"></span>
+          </span>
+        </div>
+      </section>
+
+      <section class="card metric desktop-only card-fonte" data-info="Vendas por Fonte|Quantidade de vendas por fonte de tráfego no período. Toque no nome para editar.">
+        <div class="m-label">Vendas por Fonte</div>
+        <div class="breakdown-row">
+          <span class="breakdown-name" id="vFonteNome" role="button" tabindex="0" aria-label="Editar nome da fonte"></span>
+          <span class="breakdown-right">
+            <span class="breakdown-count" id="vFonteCount"></span>
+            <svg class="mini-ring" viewBox="0 0 40 40" aria-hidden="true">
+              <circle class="ring-track" cx="20" cy="20" r="16" fill="none" stroke-width="5"></circle>
+              <circle id="ringFonte" cx="20" cy="20" r="16" fill="none" stroke="#0b5cff" stroke-width="5"></circle>
+            </svg>
+            <span class="breakdown-pct" id="vFontePct"></span>
+          </span>
+        </div>
+      </section>
+
+      <section class="card metric desktop-only card-custos" data-info="Custos de Produto|Custo dos produtos vendidos no período. Toque no valor para editar.">
+        <div class="m-label">Custos de Produto</div>
+        <div class="m-value editable" id="vCustos" role="button" tabindex="0" aria-label="Editar custos de produto"></div>
+      </section>
+
+      <section class="card metric desktop-only card-despesas" data-info="Despesas adicionais|Outras despesas do período. Toque no valor para editar.">
+        <div class="m-label">Despesas adicionais</div>
+        <div class="m-value editable" id="vDespesas" role="button" tabindex="0" aria-label="Editar despesas adicionais"></div>
+      </section>
+
+      <section class="card metric desktop-only card-taxas" data-info="Taxas|Taxas cobradas no período. Toque no valor para editar.">
+        <div class="m-label">Taxas</div>
+        <div class="m-value editable" id="vTaxas" role="button" tabindex="0" aria-label="Editar taxas"></div>
+      </section>
+
+      <section class="card metric desktop-only card-impvendas" data-info="Imposto sobre vendas|Imposto cobrado sobre as vendas no período. Toque no valor para editar.">
+        <div class="m-label">Imposto sobre vendas</div>
+        <div class="m-value editable" id="vImpVendas" role="button" tabindex="0" aria-label="Editar imposto sobre vendas"></div>
+      </section>
+
+      <section class="card metric desktop-only card-imptotal" data-info="Imposto total|Imposto sobre vendas + Imposto Meta Ads. Calculado automaticamente.">
+        <div class="m-label">Imposto total</div>
+        <div class="m-value" id="vImpTotal"></div>
+      </section>
+
+      <section class="card metric desktop-only card-impmeta" data-info="Imposto Meta Ads|Imposto cobrado sobre os anúncios da Meta no período. Toque no valor para editar.">
+        <div class="m-label">Imposto Meta Ads</div>
+        <div class="m-value editable" id="vImpMeta" role="button" tabindex="0" aria-label="Editar imposto Meta Ads"></div>
+      </section>
+
+      <section class="card metric desktop-only card-aprovacao" data-info="Taxa de Aprovação|Percentual de aprovação por forma de pagamento. Toque em cada valor para editar.">
+        <div class="m-label">Taxa de Aprovação</div>
+        <div class="aprovacao-rows">
+          <div class="aprovacao-row">
+            <span class="aprovacao-name">Cartão</span>
+            <span class="aprovacao-right">
+              <svg class="mini-ring" viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-track" cx="20" cy="20" r="16" fill="none" stroke-width="5"></circle><circle id="ringAprovCartao" cx="20" cy="20" r="16" fill="none" stroke="#0b5cff" stroke-width="5"></circle></svg>
+              <span class="aprovacao-value" id="vAprovCartao" role="button" tabindex="0" aria-label="Editar aprovação do cartão"></span>
+            </span>
+          </div>
+          <div class="aprovacao-row">
+            <span class="aprovacao-name">Pix</span>
+            <span class="aprovacao-right">
+              <svg class="mini-ring" viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-track" cx="20" cy="20" r="16" fill="none" stroke-width="5"></circle><circle id="ringAprovPix" cx="20" cy="20" r="16" fill="none" stroke="#0b5cff" stroke-width="5"></circle></svg>
+              <span class="aprovacao-value" id="vAprovPix" role="button" tabindex="0" aria-label="Editar aprovação do Pix"></span>
+            </span>
+          </div>
+          <div class="aprovacao-row">
+            <span class="aprovacao-name">Boleto</span>
+            <span class="aprovacao-right">
+              <svg class="mini-ring" viewBox="0 0 40 40" aria-hidden="true"><circle class="ring-track" cx="20" cy="20" r="16" fill="none" stroke-width="5"></circle><circle id="ringAprovBoleto" cx="20" cy="20" r="16" fill="none" stroke="#0b5cff" stroke-width="5"></circle></svg>
+              <span class="aprovacao-value" id="vAprovBoleto" role="button" tabindex="0" aria-label="Editar aprovação do boleto"></span>
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card metric desktop-only card-funil" data-info="Funil de Conversão (Meta Ads)|Etapas do funil no período. Toque em cada número para editar.">
+        <div class="m-label">Funil de Conversão (Meta Ads)</div>
+        <div class="funnel-grid">
+          <div class="funnel-stage">
+            <div class="funnel-name">Cliques</div>
+            <div class="funnel-count" id="vFunilCliques" role="button" tabindex="0" aria-label="Editar cliques"></div>
+          </div>
+          <div class="funnel-stage">
+            <div class="funnel-name">Vis. Página</div>
+            <div class="funnel-count" id="vFunilPagina" role="button" tabindex="0" aria-label="Editar visualizações de página"></div>
+          </div>
+          <div class="funnel-stage">
+            <div class="funnel-name">ICs</div>
+            <div class="funnel-count" id="vFunilIcs" role="button" tabindex="0" aria-label="Editar ICs"></div>
+          </div>
+          <div class="funnel-stage">
+            <div class="funnel-name">Vendas Inic.</div>
+            <div class="funnel-count" id="vFunilInic" role="button" tabindex="0" aria-label="Editar vendas iniciadas"></div>
+          </div>
+          <div class="funnel-stage">
+            <div class="funnel-name">Vendas Apr.</div>
+            <div class="funnel-count" id="vFunilApr" role="button" tabindex="0" aria-label="Editar vendas aprovadas"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <button class="fab-copy" id="copyBtn" type="button" aria-label="Copiar resumo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5a3 3 0 0 1 6 0"/><path d="M9 11h6M9 15h6"/></svg>
+    </button>
+
+    <nav class="bottom" aria-label="Navegação">
+      <div class="nav-in">
+        <button class="nav-btn active" type="button" aria-label="Principal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>
+        </button>
+        <button class="nav-btn" type="button" aria-label="Meta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 4H14a4 4 0 0 0-4 4v2H7.5v3H10v7h3.2v-7h2.7l.5-3h-3.2V8.3c0-.7.4-1.3 1.2-1.3h2.1Z"/></svg>
+        </button>
+        <button class="nav-btn" type="button" aria-label="Kwai">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6.5" width="13" height="11" rx="2.5"/><path d="m15.5 10.5 6-3.3v9.6l-6-3.3"/></svg>
+        </button>
+        <button class="nav-btn" type="button" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.2 18.6A2.6 2.6 0 1 1 6.6 16c.55 0 1.06.17 1.48.47V5.3c0-.42.28-.79.69-.9l8.9-2.2a.95.95 0 0 1 1.18.92v11.35a2.6 2.6 0 1 1-1.56-2.38V5.16L9.2 7.28v11.32Z"/></svg>
+        </button>
+        <button class="nav-btn" type="button" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5v5l4.5-2.5Z" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <button class="nav-btn" type="button" aria-label="Integrações">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg>
+        </button>
+        <button class="nav-btn" type="button" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Edit / info sheet -->
+    <div class="overlay" id="overlay">
+      <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+        <h2 id="sheetTitle">Editar</h2>
+        <p class="sheet-hint" id="sheetHint"></p>
+        <input id="sheetInput" type="text" autocomplete="off" />
+        <div class="sheet-actions">
+          <button class="btn-cancel" id="sheetCancel" type="button">Cancelar</button>
+          <button class="btn-save" id="sheetSave" type="button">Salvar</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        var KEY = "miniapp-dashboard-v1";
+        var defaults = {
+          bruto: 7172882.61,
+          gastos: 1027.41,
+          cpa: 23.41,
+          pendentes: 162,
+          reembolsadas: 0,
+          chargeback: 0,
+          devolvidas: 0,
+          reembolso: 0,
+          pix: 307,
+          cartao: 0,
+          boleto: 0,
+          outros: 0,
+          custos: 0,
+          despesas: 0,
+          taxas: 0,
+          impostoVendas: 0,
+          impostoMeta: 0,
+          aprovCartao: 0,
+          aprovPix: 0,
+          aprovBoleto: 0,
+          mrr: 0,
+          premiados: 0,
+          produtoNome: "Produto principal",
+          fonteNome: "N/A",
+          funilCliques: 0,
+          funilPagina: 0,
+          funilIcs: 0,
+          funilInic: 0,
+          funilApr: 0,
+          notice: "Entre no grupo de avisos e fique por dentro de todas as atualizações e novidades. CLIQUE AQUI",
+          noticeHidden: false,
+          brand: "utmify",
+          accountName: "adspogere",
+          printV7: false,
+          userName: "Kauan",
+          theme: "dark",
+          customPeriod: "",
+          filters: { periodo: "Hoje", conta: "Todas", plataformas: "Qualquer", produto: "Qualquer", fonte: "Qualquer" }
+        };
+        var state = JSON.parse(JSON.stringify(defaults));
+        try {
+          var saved = JSON.parse(localStorage.getItem(KEY) || "null");
+          if (saved) {
+            for (var k in defaults) {
+              if (saved[k] !== undefined) state[k] = saved[k];
+            }
+            if (saved.filters) {
+              for (var f in defaults.filters) {
+                if (saved.filters[f] !== undefined) state.filters[f] = saved.filters[f];
+              }
+            }
+          }
+        } catch (e) {}
+        function persist() {
+          try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+        }
+        var periodoMap = { "Últimos 14 dias": "Últimos 7 dias", "Últimos 30 dias": "Esse mês",
+          "Este mês": "Esse mês", "Todo o período": "Máximo" };
+        if (periodoMap[state.filters.periodo]) state.filters.periodo = periodoMap[state.filters.periodo];
+        /* Ajuste da print (uma vez): nome adspogere e Conta de anúncio = Todas.
+           Nenhum valor editado por ele é alterado. */
+        if (!state.printV7) {
+          state.filters.conta = "Todas";
+          state.accountName = "adspogere";
+          state.printV7 = true;
+          persist();
+        }
+
+        var $ = function (id) { return document.getElementById(id); };
+        var nf = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        function money(v) { return "R$ " + nf.format(v); }
+        function num2(v) { return (isFinite(v) ? v : 0).toFixed(2); }
+        function pct1(v) { return (isFinite(v) ? v : 0).toFixed(1) + " %"; }
+
+        var methods = [
+          { key: "pix",    name: "Pix",    color: "#0b5cff" },
+          { key: "cartao", name: "Cartão", color: "#18b7e6" },
+          { key: "boleto", name: "Boleto", color: "#f5c518" },
+          { key: "outros", name: "Outros", color: "#f0446c" }
+        ];
+
+        /* Classes p/ posicionar cada card na grade do computador */
+        [
+          ["vBruto", "card-bruto"], ["vLucro", "card-lucro"], ["vRoas", "card-roas"],
+          ["vCpa", "card-cpa"], ["vGastos", "card-gastos"], ["vLiquido", "card-liquido"],
+          ["vTotalVendas", "card-donut"], ["vPendentes", "card-pendentes"], ["vRoi", "card-roi"],
+          ["vMargem", "card-margem"], ["vReembolsadas", "card-reembolsadas"],
+          ["vChargeback", "card-chargeback"], ["vDevolvidas", "card-devolvidas"],
+          ["vReembolso", "card-reembolsos"]
+        ].forEach(function (pair) {
+          var el = $(pair[0]);
+          if (el && el.closest("section")) el.closest("section").classList.add(pair[1]);
+        });
+        var selectedMethod = "pix";
+
+        /* Legend */
+        var legend = $("legend");
+        methods.forEach(function (m) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "legend-item";
+          b.setAttribute("aria-label", "Editar vendas via " + m.name);
+          b.innerHTML = '<span class="dot" style="background:' + m.color + '"></span><span>' + m.name + "</span>";
+          b.addEventListener("click", function () {
+            selectedMethod = m.key;
+            openEdit({
+              title: "Vendas via " + m.name,
+              hint: "Quantidade de vendas pagas via " + m.name + ". O total e as porcentagens recalculam na hora.",
+              value: String(state[m.key]),
+              inputmode: "numeric",
+              onSave: function (raw) {
+                var v = parseNumber(raw);
+                state[m.key] = Math.max(0, Math.round(v));
+              }
+            });
+          });
+          legend.appendChild(b);
+        });
+
+        function renderDonut(total) {
+          var g = $("donutSegs");
+          var C = 2 * Math.PI * 80;
+          var offset = 0;
+          var html = "";
+          var labels = "";
+          methods.forEach(function (m) {
+            var frac = total > 0 ? state[m.key] / total : 0;
+            if (frac > 0) {
+              var len = frac * C;
+              html += '<circle cx="100" cy="100" r="80" fill="none" stroke="' + m.color +
+                '" stroke-width="40" stroke-dasharray="' + len + " " + (C - len) +
+                '" stroke-dashoffset="' + (-offset) + '"></circle>';
+              if (frac >= 0.04) {
+                var x, y;
+                if (frac >= 0.999) { x = 20; y = 100; }
+                else {
+                  var ang = ((offset + len / 2) / C) * 2 * Math.PI;
+                  x = 100 + 80 * Math.cos(ang);
+                  y = 100 + 80 * Math.sin(ang);
+                }
+                labels += '<text x="' + x.toFixed(1) + '" y="' + y.toFixed(1) +
+                  '" fill="#ffffff" font-size="10" font-weight="600" text-anchor="middle" dominant-baseline="middle" transform="rotate(90 ' +
+                  x.toFixed(1) + " " + y.toFixed(1) + ')">' + (frac * 100).toFixed(frac >= 0.999 ? 0 : 1) + "%</text>";
+              }
+              offset += len;
+            }
+          });
+          g.innerHTML = html + labels;
+          var sel = methods.filter(function (m) { return m.key === selectedMethod; })[0];
+          var pct = total > 0 ? (state[sel.key] / total) * 100 : 0;
+          $("vDonutPct").textContent = pct.toFixed(2) + "%";
+        }
+
+        /* Wordmark: primeira metade em negrito, resto leve (ex.: utm|ify) */
+        function renderBrand(el, text) {
+          var s = String(text || "");
+          var cut = Math.ceil(s.length / 2);
+          var strong = document.createElement("span");
+          strong.className = "wm-strong";
+          strong.textContent = s.slice(0, cut);
+          el.textContent = "";
+          el.appendChild(strong);
+          el.appendChild(document.createTextNode(s.slice(cut)));
+        }
+
+        function render() {
+          var bruto = isFinite(state.bruto) ? state.bruto : 0;
+          var gastos = isFinite(state.gastos) ? state.gastos : 0;
+          var lucro = bruto - gastos;
+          var liquido = lucro;
+          var roas = gastos !== 0 ? bruto / gastos : 0;
+          var roi = gastos !== 0 ? (lucro / gastos) * 100 : 0;
+          var margem = bruto !== 0 ? (lucro / bruto) * 100 : 0;
+          var total = ["pix", "cartao", "boleto", "outros"].reduce(function (sum, key) {
+            return sum + (isFinite(state[key]) ? state[key] : 0);
+          }, 0);
+          var cpa = total !== 0 ? gastos / total : 0;
+
+          $("vBruto").textContent = money(bruto);
+          $("vLucro").textContent = money(lucro);
+          $("vRoas").textContent = num2(roas);
+          $("vCpa").textContent = money(cpa);
+          $("vGastos").textContent = money(gastos);
+          $("vLiquido").textContent = money(liquido);
+          $("vMrr").textContent = money(isFinite(state.mrr) ? state.mrr : 0);
+          $("vTotalVendas").textContent = total;
+          var desk = window.innerWidth >= 1024;
+          $("vPendentes").textContent = money(state.pendentes);
+          $("vRoi").textContent = desk ? num2(roi) : num2(roi) + " %";
+          $("vMargem").textContent = desk ? (isFinite(margem) ? margem : 0).toFixed(1) + "%" : num2(margem) + " %";
+          $("vReembolsadas").textContent = money(state.reembolsadas);
+          $("vChargeback").textContent = desk ? state.chargeback.toFixed(1) + "%" : pct1(state.chargeback);
+          $("vDevolvidas").textContent = money(state.devolvidas);
+          $("vReembolso").textContent = desk ? state.reembolso.toFixed(1) + "%" : pct1(state.reembolso);
+          renderBrand($("brandName"), state.brand);
+          renderBrand($("brandNameDesk"), state.brand);
+          $("accountName").textContent = state.accountName || "adspogere";
+          $("vImpVendas").textContent = money(state.impostoVendas);
+          $("vImpMeta").textContent = money(state.impostoMeta);
+          $("vImpTotal").textContent = money((state.impostoVendas || 0) + (state.impostoMeta || 0));
+          [["vAprovCartao", "ringAprovCartao", state.aprovCartao],
+           ["vAprovPix", "ringAprovPix", state.aprovPix],
+           ["vAprovBoleto", "ringAprovBoleto", state.aprovBoleto]].forEach(function (t) {
+            var v = isFinite(t[2]) ? t[2] : 0;
+            $(t[0]).textContent = v > 0 ? v.toFixed(1) + "%" : "N/A";
+            $(t[1]).setAttribute("stroke-dasharray", (Math.min(100, Math.max(0, v)) / 100 * 2 * Math.PI * 16) + " " + 2 * Math.PI * 16);
+          });
+          $("produtoEmpty").style.display = total > 0 ? "none" : "block";
+          $("produtoRow").style.display = total > 0 ? "" : "none";
+          $("vCustos").textContent = money(state.custos);
+          $("vDespesas").textContent = money(state.despesas);
+          $("vTaxas").textContent = money(state.taxas);
+          $("vPremiados").textContent = "R$ " + (isFinite(state.premiados) ? state.premiados : 0).toFixed(2) + " / R$ 1M";
+          $("premiadosFill").style.width = Math.min(100, Math.max(0, (state.premiados || 0) / 10000)) + "%";
+          var userParts = String(state.userName || "Kauan").trim().split(/\s+/).filter(Boolean);
+          $("vUserName").textContent = userParts.join(" ") || "Kauan";
+          $("vUserAvatar").textContent = userParts.length > 1
+            ? (userParts[0].charAt(0) + userParts[userParts.length - 1].charAt(0)).toUpperCase()
+            : (userParts[0] ? userParts[0].charAt(0).toUpperCase() : "K");
+          $("vProdutoNome").textContent = state.produtoNome;
+          $("vFonteNome").textContent = state.fonteNome;
+          var breakPct = total > 0 ? 100 : 0;
+          var ringC = 2 * Math.PI * 16;
+          $("vProdutoCount").textContent = total;
+          $("vFonteCount").textContent = total;
+          $("vProdutoPct").textContent = breakPct.toFixed(1) + "%";
+          $("vFontePct").textContent = breakPct.toFixed(1) + "%";
+          $("ringProduto").setAttribute("stroke-dasharray", (breakPct / 100 * ringC) + " " + ringC);
+          $("ringFonte").setAttribute("stroke-dasharray", (breakPct / 100 * ringC) + " " + ringC);
+          $("vFunilCliques").textContent = state.funilCliques;
+          $("vFunilPagina").textContent = state.funilPagina;
+          $("vFunilIcs").textContent = state.funilIcs;
+          $("vFunilInic").textContent = state.funilInic;
+          $("vFunilApr").textContent = state.funilApr;
+          [["vFunilCliques", state.funilCliques], ["vFunilPagina", state.funilPagina],
+           ["vFunilIcs", state.funilIcs], ["vFunilInic", state.funilInic],
+           ["vFunilApr", state.funilApr]].forEach(function (t) {
+            var el = $(t[0]);
+            var pctEl = el.parentNode.querySelector(".funnel-pct");
+            if (!pctEl) {
+              pctEl = document.createElement("div");
+              pctEl.className = "funnel-pct";
+              el.parentNode.appendChild(pctEl);
+            }
+            var base = isFinite(state.funilCliques) ? state.funilCliques : 0;
+            pctEl.textContent = base > 0 ? ((t[1] / base) * 100).toFixed(1) + "%" : "—";
+          });
+          renderDonut(total);
+        }
+
+        /* ---------- Editing ---------- */
+        function parseNumber(raw) {
+          if (raw === null || raw === undefined) return 0;
+          var s = String(raw).replace(/[R$\s%]/g, "").trim();
+          if (!s) return 0;
+          if (s.indexOf(",") !== -1) {
+            s = s.replace(/\./g, "").replace(",", ".");
+          }
+          var v = parseFloat(s);
+          return isFinite(v) ? v : 0;
+        }
+        function plainBR(v) { return nf.format(v); }
+
+        var overlay = $("overlay"), sheetInput = $("sheetInput");
+        var currentSave = null, infoMode = false, sheetLive = null, sheetRevert = null;
+        function openSheet(title, hint, value, inputmode, onSave, live, revert) {
+          $("sheetTitle").textContent = title;
+          $("sheetHint").textContent = hint || "";
+          sheetInput.style.display = value === null ? "none" : "";
+          $("sheetCancel").style.display = value === null ? "none" : "";
+          $("sheetSave").textContent = value === null ? "Fechar" : "Salvar";
+          infoMode = value === null;
+          if (value !== null) {
+            sheetInput.value = value;
+            sheetInput.setAttribute("inputmode", inputmode || "decimal");
+          }
+          currentSave = onSave || null;
+          sheetLive = live || null;
+          sheetRevert = revert || null;
+          overlay.classList.add("open");
+          if (value !== null) {
+            setTimeout(function () { sheetInput.focus(); sheetInput.select(); }, 60);
+          }
+        }
+        function openEdit(opts) {
+          /* Recalcula tudo na hora, conforme digita; Cancelar volta ao valor anterior. */
+          var snapshot = JSON.parse(JSON.stringify(state));
+          function apply(raw) {
+            state = JSON.parse(JSON.stringify(snapshot));
+            opts.onSave(raw);
+            render();
+          }
+          openSheet(opts.title, opts.hint, opts.value, opts.inputmode, function () {
+            apply(sheetInput.value);
+            persist();
+          }, apply, function () {
+            state = JSON.parse(JSON.stringify(snapshot));
+            render();
+          });
+        }
+        function closeSheet(revert) {
+          if (revert && sheetRevert) sheetRevert();
+          overlay.classList.remove("open");
+          currentSave = null; sheetLive = null; sheetRevert = null;
+        }
+        $("sheetCancel").addEventListener("click", function () { closeSheet(true); });
+        $("sheetSave").addEventListener("click", function () {
+          if (!infoMode && currentSave) currentSave();
+          closeSheet(false);
+        });
+        overlay.addEventListener("click", function (e) { if (e.target === overlay) closeSheet(true); });
+        sheetInput.addEventListener("input", function () {
+          if (sheetLive) sheetLive(sheetInput.value);
+        });
+        sheetInput.addEventListener("keydown", function (e) {
+          if (e.key === "Enter") { e.preventDefault(); $("sheetSave").click(); }
+          if (e.key === "Escape") closeSheet(true);
+        });
+
+        function bindMoney(id, key, title, hint) {
+          var el = $(id);
+          function go() {
+            openEdit({
+              title: title, hint: hint,
+              value: plainBR(state[key]), inputmode: "decimal",
+              onSave: function (raw) { state[key] = parseNumber(raw); }
+            });
+          }
+          el.addEventListener("click", go);
+          el.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+        }
+        function bindPct(id, key, title, hint) {
+          var el = $(id);
+          function go() {
+            openEdit({
+              title: title, hint: hint,
+              value: String(state[key]).replace(".", ","), inputmode: "decimal",
+              onSave: function (raw) { state[key] = parseNumber(raw); }
+            });
+          }
+          el.addEventListener("click", go);
+          el.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+        }
+
+        function bindCount(id, key, title, hint) {
+          var el = $(id);
+          function go() {
+            openEdit({
+              title: title, hint: hint,
+              value: String(state[key]), inputmode: "numeric",
+              onSave: function (raw) { state[key] = Math.max(0, Math.round(parseNumber(raw))); }
+            });
+          }
+          el.addEventListener("click", go);
+          el.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+        }
+        function bindText(id, key, title, hint) {
+          var el = $(id);
+          function go() {
+            openEdit({
+              title: title, hint: hint,
+              value: state[key], inputmode: "text",
+              onSave: function (raw) {
+                var v = String(raw).trim();
+                if (v) state[key] = v;
+              }
+            });
+          }
+          el.addEventListener("click", go);
+          el.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+        }
+
+        bindMoney("vBruto", "bruto", "Faturamento Bruto", "Valor total das vendas. Lucro, ROAS, ROI, margem e líquido recalculam na hora.");
+        bindMoney("vGastos", "gastos", "Gastos com anúncios", "Total investido em anúncios. Lucro, ROAS, ROI, margem e líquido recalculam na hora.");
+        bindMoney("vMrr", "mrr", "MRR", "Receita recorrente mensal exibida no card MRR.");
+        bindText("accountBtn", "accountName", "Nome da conta", "Nome exibido no topo, ao lado da logo utmify.");
+        bindMoney("vPendentes", "pendentes", "Vendas Pendentes", "Valor das vendas pendentes.");
+        bindMoney("vReembolsadas", "reembolsadas", "Vendas Reembolsadas", "Valor das vendas reembolsadas.");
+        bindPct("vChargeback", "chargeback", "Chargeback", "Percentual de chargebacks.");
+        bindMoney("vDevolvidas", "devolvidas", "Vendas Devolvidas", "Valor das vendas devolvidas.");
+        bindPct("vReembolso", "reembolso", "Reembolsos", "Percentual de reembolsos.");
+        bindMoney("vCustos", "custos", "Custos de Produto", "Custo dos produtos vendidos no período.");
+        bindMoney("vDespesas", "despesas", "Despesas adicionais", "Outras despesas do período.");
+        bindMoney("vTaxas", "taxas", "Taxas", "Taxas cobradas no período.");
+        bindMoney("vImpVendas", "impostoVendas", "Imposto sobre vendas", "Imposto cobrado sobre as vendas. O imposto total recalcula na hora.");
+        bindMoney("vImpMeta", "impostoMeta", "Imposto Meta Ads", "Imposto cobrado sobre os anúncios da Meta. O imposto total recalcula na hora.");
+        bindPct("vAprovCartao", "aprovCartao", "Aprovação — Cartão", "Percentual de aprovação dos pagamentos no cartão.");
+        bindPct("vAprovPix", "aprovPix", "Aprovação — Pix", "Percentual de aprovação dos pagamentos via Pix.");
+        bindPct("vAprovBoleto", "aprovBoleto", "Aprovação — Boleto", "Percentual de aprovação dos pagamentos via boleto.");
+        bindText("vProdutoNome", "produtoNome", "Vendas por Produto", "Nome do produto exibido no card.");
+        bindText("vFonteNome", "fonteNome", "Vendas por Fonte", "Nome da fonte de tráfego exibida no card.");
+        bindCount("vFunilCliques", "funilCliques", "Cliques", "Cliques no anúncio no período.");
+        bindCount("vFunilPagina", "funilPagina", "Vis. Página", "Visualizações da página no período.");
+        bindCount("vFunilIcs", "funilIcs", "ICs", "Inícios de checkout no período.");
+        bindCount("vFunilInic", "funilInic", "Vendas Inic.", "Vendas iniciadas no período.");
+        bindCount("vFunilApr", "funilApr", "Vendas Apr.", "Vendas aprovadas no período.");
+
+        /* Premiados (topo do computador) */
+        $("premiadosBtn").addEventListener("click", function () {
+          openEdit({
+            title: "Prêmios",
+            hint: "Valor acumulado exibido ao lado da meta de R$ 1M.",
+            value: plainBR(state.premiados), inputmode: "decimal",
+            onSave: function (raw) { state.premiados = parseNumber(raw); }
+          });
+        });
+
+        /* Nome e avatar (topo do computador) */
+        $("userBtn").addEventListener("click", function () {
+          openEdit({
+            title: "Seu nome",
+            hint: "Nome exibido no topo, ao lado do avatar. As iniciais do avatar atualizam sozinhas.",
+            value: state.userName, inputmode: "text",
+            onSave: function (raw) {
+              var v = String(raw).trim().replace(/\s+/g, " ");
+              if (v) state.userName = v;
+            }
+          });
+        });
+
+        /* Info icons */
+        var infoSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 11v5" stroke-linecap="round"/><circle cx="12" cy="8" r="0.6" fill="currentColor"/></svg>';
+        document.querySelectorAll("[data-info]").forEach(function (card) {
+          var parts = card.getAttribute("data-info").split("|");
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "info-btn";
+          b.setAttribute("aria-label", "Sobre " + parts[0]);
+          b.innerHTML = infoSvg;
+          b.addEventListener("click", function () { openSheet(parts[0], parts[1], null); });
+          card.appendChild(b);
+        });
+
+        /* Brand name */
+        $("brandBtn").addEventListener("click", function () {
+          openEdit({
+            title: "Nome da marca",
+            hint: "Nome exibido ao lado da logo no topo.",
+            value: state.brand, inputmode: "text",
+            onSave: function (raw) {
+              var v = String(raw).trim();
+              if (v) state.brand = v;
+            }
+          });
+        });
+
+        /* Edit-mode toggle (pencil) — celular e computador */
+        function toggleEditing() {
+          var on = document.body.classList.toggle("editing");
+          $("editToggle").classList.toggle("active", on);
+          $("editToggleDesk").classList.toggle("active", on);
+        }
+        $("editToggle").addEventListener("click", toggleEditing);
+        $("editToggleDesk").addEventListener("click", toggleEditing);
+
+        /* Theme toggle — celular e computador */
+        function applyTheme() {
+          document.documentElement.setAttribute("data-theme", state.theme);
+          document.querySelectorAll("[data-theme-opt]").forEach(function (b) {
+            b.classList.toggle("sel", b.getAttribute("data-theme-opt") === state.theme);
+          });
+        }
+        function toggleTheme() {
+          state.theme = state.theme === "dark" ? "light" : "dark";
+          persist(); applyTheme();
+        }
+        $("themeToggle").addEventListener("click", toggleTheme);
+        $("themeToggleDesk").addEventListener("click", function (e) {
+          e.stopPropagation();
+          $("aparenciaPop").classList.toggle("open");
+        });
+        document.querySelectorAll("[data-theme-opt]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            state.theme = b.getAttribute("data-theme-opt");
+            persist(); applyTheme();
+            $("aparenciaPop").classList.remove("open");
+          });
+        });
+        document.addEventListener("click", function (e) {
+          var pop = $("aparenciaPop");
+          if (pop.classList.contains("open") && !pop.contains(e.target)) pop.classList.remove("open");
+        });
+
+        /* Olho (computador): oculta/mostra os valores */
+        $("eyeToggle").addEventListener("click", function () {
+          var hidden = document.body.classList.toggle("values-hidden");
+          this.classList.toggle("active", hidden);
+          this.setAttribute("aria-label", hidden ? "Mostrar valores" : "Ocultar valores");
+        });
+
+        /* Menu lateral (computador) */
+        document.querySelectorAll(".side-item").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            document.querySelectorAll(".side-item").forEach(function (b) { b.classList.remove("active"); });
+            btn.classList.add("active");
+            if (btn.textContent.trim() === "Resumo") window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        });
+
+        /* Filters */
+        document.querySelectorAll("select[data-filter]").forEach(function (sel) {
+          var key = sel.getAttribute("data-filter");
+          if (state.filters[key]) sel.value = state.filters[key];
+          if (sel.selectedIndex < 0) sel.selectedIndex = 0;
+          state.filters[key] = sel.value;
+          sel.addEventListener("change", function () {
+            state.filters[key] = sel.value;
+            persist();
+          });
+        });
+        var customInput = $("customPeriodInput");
+        customInput.value = state.customPeriod || "";
+        customInput.addEventListener("input", function () {
+          state.customPeriod = customInput.value;
+          persist();
+        });
+
+        /* Período personalizado: mostra o campo de data */
+        function syncCustomPeriod() {
+          $("customPeriod").classList.toggle("show", $("fPeriodo").value === "Personalizado");
+        }
+        $("fPeriodo").addEventListener("change", syncCustomPeriod);
+        syncCustomPeriod();
+
+        /* Mais filtros */
+        $("maisFiltrosBtn").addEventListener("click", function () {
+          var box = $("maisFiltros");
+          var open = box.classList.toggle("open");
+          this.firstChild.textContent = open ? "Menos filtros " : "Mais filtros ";
+        });
+
+        /* Atualizar */
+        var justUpdated = false;
+        function syncUpdatedLabel() {
+          if (justUpdated) return;
+          $("updatedText").textContent = window.innerWidth >= 1024
+            ? "Atualizado há 1 minuto"
+            : "Atualizado agora mesmo";
+        }
+        window.addEventListener("resize", function () { syncUpdatedLabel(); render(); });
+        $("btnAtualizar").addEventListener("click", function () {
+          var btn = this;
+          if (btn.classList.contains("loading")) return;
+          btn.classList.add("loading");
+          btn.textContent = "Atualizar...";
+          render();
+          setTimeout(function () {
+            btn.classList.remove("loading");
+            btn.textContent = "Atualizar";
+            justUpdated = true;
+            $("updatedText").textContent = "Atualizado agora mesmo";
+          }, 900);
+        });
+
+        /* Botão prancheta: copia o resumo */
+        $("copyBtn").addEventListener("click", function () {
+          var btn = this;
+          var lucro = (isFinite(state.bruto) ? state.bruto : 0) - (isFinite(state.gastos) ? state.gastos : 0);
+          var text = "Resumo\nLucro: " + money(lucro) +
+            "\nMRR: " + money(isFinite(state.mrr) ? state.mrr : 0) +
+            "\nFaturamento Bruto: " + money(state.bruto) +
+            "\nGastos com anúncios: " + money(state.gastos);
+          function done() {
+            btn.setAttribute("aria-label", "Resumo copiado");
+            btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg>';
+            setTimeout(function () {
+              btn.setAttribute("aria-label", "Copiar resumo");
+              btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5a3 3 0 0 1 6 0"/><path d="M9 11h6M9 15h6"/></svg>';
+            }, 1400);
+          }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(done, done);
+          } else {
+            var ta = document.createElement("textarea");
+            ta.value = text; document.body.appendChild(ta); ta.select();
+            try { document.execCommand("copy"); } catch (e) {}
+            document.body.removeChild(ta); done();
+          }
+        });
+
+        /* Bottom nav active state */
+        document.querySelectorAll(".nav-btn").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            document.querySelectorAll(".nav-btn").forEach(function (b) { b.classList.remove("active"); });
+            btn.classList.add("active");
+            if (btn.getAttribute("aria-label") === "Principal") {
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+          });
+        });
+
+        /* Garante que tudo editado fique salvo ao sair/fechar o app */
+        window.addEventListener("pagehide", persist);
+        document.addEventListener("visibilitychange", function () {
+          if (document.visibilityState === "hidden") persist();
+        });
+
+        applyTheme();
+        syncUpdatedLabel();
+        render();
+      })();
+    </script>
+  </body>
+</html>
